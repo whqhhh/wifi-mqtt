@@ -1,0 +1,2 @@
+source D:/esp-code/mymqtt/build/gdbinit/symbols
+source D:/esp-code/mymqtt/build/gdbinit/connect
