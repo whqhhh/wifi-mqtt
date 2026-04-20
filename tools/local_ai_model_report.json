@@ -1,0 +1,146 @@
+{
+  "input": "D:\\esp-code\\BLE-WIFI\\tools\\launchers\\internal\\telemetry\\..\\..\\..\\telemetry_training_ready.csv",
+  "feature_names": [
+    "temp_c",
+    "hum_rh",
+    "door_open",
+    "zone_abnormal_ratio",
+    "zone_consistency_score",
+    "central_score",
+    "cross_zone_score",
+    "cross_zone_temp_delta_c",
+    "cross_zone_hum_delta_rh",
+    "cross_zone_abnormal_sync"
+  ],
+  "feature_version": 3,
+  "split_mode": "stable_hash",
+  "samples_total": 2314,
+  "samples_train": 1861,
+  "samples_val": 453,
+  "dropped": {},
+  "imputed_non_core_feature_count": {
+    "zone_consistency_score": 1513,
+    "cross_zone_score": 2314,
+    "cross_zone_temp_delta": 2314,
+    "cross_zone_hum_delta": 2314,
+    "cross_zone_abnormal_sync": 2314,
+    "zone_point_total": 304,
+    "zone_point_abnormal": 304
+  },
+  "label_distribution": {
+    "0": 310,
+    "1": 834,
+    "2": 1170
+  },
+  "train_label_distribution": {
+    "0": 255,
+    "1": 684,
+    "2": 922
+  },
+  "class_balance_enabled": true,
+  "class_weights": [
+    1.8188656172308968,
+    0.6780858660729221,
+    0.5030485166961808
+  ],
+  "epochs": 320,
+  "effective_epochs": 320,
+  "best_epoch": 320,
+  "patience": 40,
+  "learning_rate": 0.06,
+  "l2": 0.0002,
+  "min_samples": 30,
+  "min_classes": 2,
+  "train": {
+    "count": 1861,
+    "accuracy": 0.9758194519075766,
+    "balanced_accuracy": 0.980330147814349,
+    "macro_f1": 0.9786213197212796,
+    "weighted_f1": 0.9758751060124126,
+    "confusion": [
+      [
+        253,
+        2,
+        0
+      ],
+      [
+        3,
+        672,
+        9
+      ],
+      [
+        0,
+        31,
+        891
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.98828125,
+        "recall": 0.9921568627450981,
+        "f1": 0.990215264187867,
+        "support": 255
+      },
+      "1": {
+        "precision": 0.9531914893617022,
+        "recall": 0.9824561403508771,
+        "f1": 0.9676025917926566,
+        "support": 684
+      },
+      "2": {
+        "precision": 0.99,
+        "recall": 0.9663774403470716,
+        "f1": 0.9780461031833151,
+        "support": 922
+      }
+    }
+  },
+  "val": {
+    "count": 453,
+    "accuracy": 0.9580573951434879,
+    "balanced_accuracy": 0.965355164548713,
+    "macro_f1": 0.961807303714363,
+    "weighted_f1": 0.9583214455633874,
+    "confusion": [
+      [
+        54,
+        1,
+        0
+      ],
+      [
+        1,
+        145,
+        4
+      ],
+      [
+        0,
+        13,
+        235
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.9818181818181818,
+        "recall": 0.9818181818181818,
+        "f1": 0.9818181818181818,
+        "support": 55
+      },
+      "1": {
+        "precision": 0.9119496855345912,
+        "recall": 0.9666666666666667,
+        "f1": 0.9385113268608414,
+        "support": 150
+      },
+      "2": {
+        "precision": 0.9832635983263598,
+        "recall": 0.9475806451612904,
+        "f1": 0.9650924024640657,
+        "support": 248
+      }
+    }
+  },
+  "loss_start": 1.098612288668082,
+  "loss_end": 0.2738605461916967,
+  "val_loss_end": 0.35029237785616096,
+  "header_output": "D:\\esp-code\\BLE-WIFI\\tools\\launchers\\internal\\telemetry\\..\\..\\..\\..\\main\\local_ai_trained_params.h"
+}

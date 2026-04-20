@@ -1,0 +1,9 @@
+# Name,        Type, SubType, Offset, Size,    Flags
+# Keep default NVS for BLE/Wi-Fi/system configs.
+nvs,           data, nvs,     ,      0x10000,
+# Dedicated backlog NVS for reliable uplink queue.
+nvs_backlog,   data, nvs,     ,      0x20000,
+phy_init,      data, phy,     ,      0x1000,
+# Single factory app partition (16MB flash target).
+factory,       app,  factory, ,      0x200000,
+

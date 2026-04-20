@@ -1,0 +1,30 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "ai_detector.c"
+        "ble_client.c"
+        "central_zone_analyzer.c"
+       
+        "cloud_ai_bridge.c"
+        "data_parser.c"
+        "intercore_bus.c"
+        "local_interaction.c"
+        "local_ai_model.c"
+        "mqtt_uplink.c"
+        "topic_registry.c"
+        "uplink_backlog.c"
+        "wifi_manager.c"
+        "wifi_uplink.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        bt
+        nvs_flash
+        esp_wifi
+        esp_event
+        esp_netif
+        lwip
+        mqtt
+        json
+        driver
+)
